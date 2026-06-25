@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Pero Corre DOOM? - Feria de Ciencias 2026</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-light">
+
+    <div class="container my-5 p-4 bg-black rounded shadow border border-danger">
+        
+        <header class="text-center mb-5 pt-2">
+            <span class="badge bg-danger mb-3 px-3 py-2 text-uppercase tracking-wider">Feria de Educación, Arte, Ciencias y Tecnología 2026</span>
+            <h1 class="display-3 fw-extrabold text-uppercase text-danger doom-title mb-2">¿Pero Corre DOOM?</h1>
+            <p class="lead text-muted fs-4">Experimentación tecnológica y robótica aplicada a dispositivos no convencionales</p>
+            <div class="text-secondary small border-top border-bottom border-secondary py-2 my-3">
+                <strong>Área:</strong> Tecnología, Programación y Robótica | <strong>Nivel:</strong> Secundario Técnico
+            </div>
+        </header>
+        
+        <nav class="bg-dark p-3 rounded border border-secondary mb-5">
+            <h4 class="h6 text-danger fw-bold mb-3 text-center text-md-start">ÍNDICE DEL PROYECTO</h4>
+            <ul class="nav justify-content-center justify-content-md-start gap-2">
+                <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger text-white px-3" href="#resumen">RESUMEN</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger text-white px-3" href="#etapa1">ETAPA 1: SELECCIÓN</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger text-white px-3" href="#etapa2">ETAPA 2: INVESTIGACIÓN</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger text-white px-3" href="#etapa3">ETAPA 3: VIABILIDAD</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger text-white px-3" href="#productos">PRODUCTOS</a></li>
+                <li class="nav-item"><a class="nav-link btn btn-sm btn-outline-danger text-white px-3" href="#conclusiones">CONCLUSIONES</a></li>
+            </ul>
+        </nav>
+
+       <div id="doomCarousel" class="carousel slide mb-5 rounded overflow-hidden border border-danger" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#doomCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#doomCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#doomCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+1    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active" data-bs-interval="5000">
+            <img src="doom-eternal-concept-artwork-bkpnoy71mi77p4l3.jpg" class="d-block w-100" alt="DOOM Gameplay" style="object-fit: cover; height: 400px;">
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+            <img src="f814e6d4-deb5-4805-aaa5-01c437abdfb5-profile_image-300x300.png" class="d-block w-100" alt="LG C195" style="object-fit: cover; height: 400px;">
+        </div>
+        <div class="carousel-item" data-bs-interval="5000">
+            <img src="thumb-440-1103348.webp" class="d-block w-100" alt="Hardware de Celulares Antiguos" style="object-fit: cover; height: 400px;">
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#doomCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#doomCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+</div>
+
+        <section id="resumen" class="mb-5 scroll-margin">
+            <h3 class="h4 text-danger border-bottom border-danger pb-2 mb-3 text-uppercase">Resumen del Proyecto</h3>
+            <p class="fs-5 text-secondary-light">DOOM (1993) es un videojuego que necesita ciertos recursos mínimos de hardware para funcionar. Lo interesante es que muchos objetos cotidianos que no parecen computadoras —una tostadora inteligente, un cajero automático, una impresora— tienen adentro procesadores, memoria y pantallas. ¿Podrían correr DOOM?</p>
+            <p class="fs-5 text-secondary-light">A partir de este disparador y meme tecnológico, exploramos los límites del hardware mediante programación, analizando qué características técnicas permiten ejecutar software complejo a través de modificaciones, emulación y optimizaciones.</p>
+        </section>
+
+        <hr class="border-danger my-5">
+
+        <section id="etapa1" class="mb-5 scroll-margin">
+            <h3 class="h4 text-danger border-bottom border-danger pb-2 mb-3 text-uppercase">Primera Etapa: Selección de Dispositivos</h3>
+            <p>Después de debatirlo y analizar las opciones en equipo, los objetos y dispositivos elegidos para evaluar la posibilidad de correr DOOM fueron: <span class="badge bg-secondary">Sony Ericsson</span>, <span class="badge bg-secondary">Samsung J1 Core</span> y <span class="badge bg-danger">LG C195</span>.</p>
+            
+            <div class="table-responsive my-4">
+                <table class="table table-dark table-striped table-hover table-bordered align-middle text-center">
+                    <thead class="table-danger border-dark">
+                        <tr>
+                            <th scope="col" class="text-start">Criterio de Evaluación</th>
+                            <th scope="col">LG C195</th>
+                            <th scope="col">Samsung J1 Core</th>
+                            <th scope="col">Sony Ericsson</th>
+                        </tr>
+                    </thead>
+                    <body>
+                        <tr>
+                            <th scope="row" class="text-start fw-normal">¿El objeto tiene algún tipo de pantalla o display?</th>
+                            <td class="text-success fw-bold">✔️</td>
+                            <td class="text-success fw-bold">✔️</td>
+                            <td class="text-success fw-bold">✔️</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-start fw-normal">¿El objeto "hace algo" cuando recibe una señal?</th>
+                            <td class="text-success fw-bold">✔️</td>
+                            <td class="text-success fw-bold">✔️</td>
+                            <td class="text-success fw-bold">✔️</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="text-start fw-normal">¿Es un objeto real al que podrían acceder para buscar información?</th>
+                            <td class="text-success fw-bold">✔️</td>
+                            <td class="text-success fw-bold">✔️</td>
+                            <td class="text-success fw-bold">✔️</td>
+                        </tr>
+                    </body>
+                </table>
+            </div>
+
+            <div class="bg-dark p-4 rounded border-start border-4 border-danger mt-4">
+                <h4 class="h5 text-white mb-2">Elección del Dispositivo Base: <span class="text-danger">LG C195</span></h4>
+                <p class="mb-0 text-muted">Tomamos esta decisión porque consideramos mucho más interesante y desafiante lograr que DOOM corra en este celular. En el caso del Samsung J1 Core, se podría utilizar directamente una versión nativa de Android, lo cual resta complejidad técnica. Por otro lado, no contamos físicamente con el Sony Ericsson. El LG C195 nos abre las puertas a experimentar con las versiones del juego basadas en <strong>Java (J2ME)</strong>, lo cual hace al proyecto significativamente más interesante desde el punto de vista de la programación.</p>
+            </div>
+        </section>
+
+        <hr class="border-danger my-5">
+
+        <section id="etapa2" class="mb-5 scroll-margin">
+            <h3 class="h4 text-danger border-bottom border-danger pb-2 mb-3 text-uppercase">Segunda Etapa: Recolección de Datos Técnicos</h3>
+            <p>Procedimos a realizar una investigación técnica profunda sobre los componentes internos del <strong>LG C195</strong> para verificar si cumple con los requisitos del juego:</p>
+            
+            <div class="table-responsive my-4">
+                <table class="table table-dark table-striped table-bordered align-middle">
+                    <thead class="table-active">
+                        <tr>
+                            <th scope="col" style="width: 25%;">Dato Buscado</th>
+                            <th scope="col" style="width: 25%;">Fuente de Información</th>
+                            <th scope="col" style="width: 50%;">Resultado / Información Encontrada</th>
+                        </tr>
+                    </thead>
+                    <body>
+                        <tr>
+                            <td><strong>CPU / PROCESADOR</strong></td>
+                            <td>Gemini</td>
+                            <td>Chip de un solo núcleo</td>
+                        </tr>
+                        <tr>
+                            <td><strong>RAM</strong></td>
+                            <td>Gemini</td>
+                            <td><span class="badge bg-danger">78.4 MB</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>PANTALLA / DISPLAY</strong></td>
+                            <td>Wikipedia</td>
+                            <td>320 x 240 píxeles</td>
+                        </tr>
+                        <tr>
+                            <td><strong>SISTEMA OPERATIVO</strong></td>
+                            <td>Búsqueda General</td>
+                            <td><span class="text-warning">⚠️ No Encontrado de forma explícita</span> (Propietario)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>DATO RELEVANTE EXTRA</strong></td>
+                            <td><a href="https://www.phonearena.com/phones/LG-C195_id6950" target="_blank" class="text-danger text-decoration-none fw-bold">PhoneArena ↗</a></td>
+                            <td class="text-success">Soporta la ejecución de entornos y aplicaciones móviles *Java*</td>
+                        </tr>
+                    </body>
+                </table>
+            </div>
+            <p class="text-muted small italic">💡 <strong>Nota de investigación:</strong> Aunque no se pudo localizar el nombre exacto del sistema operativo propietario del dispositivo, la inteligencia artificial nos aclaró que no está basado en Android. Sin embargo, al confirmar que cuenta con soporte completo para Java, el objetivo del proyecto sigue siendo totalmente viable.</p>
+        </section>
+
+        <hr class="border-danger my-5">
+
+        <section id="etapa3" class="mb-5 scroll-margin">
+            <h3 class="h4 text-danger border-bottom border-danger pb-2 mb-3 text-uppercase">Tercera Etapa: Análisis de Viabilidad Técnica</h3>
+            <p>Con las especificaciones del hardware sobre la mesa, cruzamos los datos críticos del <strong>LG C195</strong>:</p>
+            
+            <div class="row row-cols-1 row-cols-md-2 g-3 my-3">
+                <div class="col">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <strong>Procesador:</strong> Chip de un solo núcleo (Suficiente para cálculos en 2.5D).
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <strong>Memoria RAM:</strong> 78.4 MB (Supera ampliamente los 4MB requeridos por el DOOM original).
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <strong>Resolución:</strong> 320 x 240 píxeles (Resolución ideal para juegos móviles de esa época).
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="p-3 bg-dark rounded border border-secondary h-100">
+                        <strong>Almacenamiento:</strong> Tarjetas de 1 o 2 GB (Espacio de sobra para los archivos .WAD o .JAR).
+                    </div>
+                </div>
+            </div>
+
+            <div class="my-4 p-4 bg-danger bg-opacity-10 rounded border-start border-4 border-danger">
+                <p class="mb-0 fs-5 italic text-light">
+                    "<strong>Conclusión de viabilidad:</strong> Es totalmente posible correr DOOM (o alguna de sus versiones adaptadas) en el celular LG C195. Debido a que el dispositivo contiene la gran mayoría de los recursos de hardware requeridos, no se presentará ninguna clase de problemas técnicos insalvables para llevar adelante el proyecto."
+                </p>
+            </div>
+        </section>
+
+        <hr class="border-danger my-5">
+
+        <section id="productos" class="mb-5 scroll-margin">
+            <h3 class="h4 text-danger border-bottom border-danger pb-2 mb-3 text-uppercase">Productos Tecnológicos Desarrollados</h3>
+            <div class="row g-4 mt-2">
+                <div class="col-md-6">
+                    <div class="card bg-dark text-white h-100 border border-secondary">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger fw-bold">1. Entorno de Ejecución DOOM Java</h5>
+                            <p class="card-text text-muted">Adaptación y carga de archivos binarios (.JAR) optimizados para la arquitectura de procesamiento y resolución de pantalla del LG C195.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card bg-dark text-white h-100 border border-secondary">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger fw-bold">2. Documentación e Informe de Campo</h5>
+                            <p class="card-text text-muted">Registro detallado de los pasos de instalación, análisis de rendimiento y limitaciones del entorno móvil sin soporte Android.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-danger my-5">
+
+        <section id="conclusiones" class="mb-3 scroll-margin">
+            <h3 class="h4 text-danger border-bottom border-danger pb-2 mb-3 text-uppercase">Conclusiones Generales</h3>
+            <p class="fs-5 text-muted">La articulación pedagógica de este proyecto demuestra cómo la cultura geek y el análisis técnico se unen en la educación técnico-profesional. Fomentamos el aprendizaje basado en problemas reales de optimización de código, validando cómo el software libre y las plataformas heredadas permiten revivir hardware antiguo con fines educativos.</p>
+            
+            <div class="d-flex flex-wrap gap-3 mt-4">
+                <div class="dropdown">
+                    <button class="btn btn-danger dropdown-toggle px-4" type="button" id="dropdownAlumnos" data-bs-toggle="dropdown" aria-expanded="false">
+                        Estudiantes Expositores
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-dark border-danger shadow" aria-labelledby="dropdownAlumnos">
+                        <li><span class="dropdown-item-text fw-bold text-danger">Amadeo Nesi</span></li>
+                        <li><hr class="dropdown-divider bg-secondary"></li>
+                        <li><span class="dropdown-item-text text-muted small">Integrantes del Equipo:</span></li>
+                        <li><span class="dropdown-item-text text-light">Jonás</span></li>
+                        <li><span class="dropdown-item-text text-light">Valen</span></li>
+                        <li><span class="dropdown-item-text text-light">Matías</span></li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button class="btn btn-outline-light dropdown-toggle px-4" type="button" id="dropdownInstitucional" data-bs-toggle="dropdown" aria-expanded="false">
+                        Información Institucional
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-dark p-3 border-secondary shadow" aria-labelledby="dropdownInstitucional" style="min-width: 290px;">
+                        <li class="mb-1"><strong>Asesora Docente:</strong> D’Aversa Barbara</li>
+                        <li class="mb-1"><strong>Institución:</strong> Localidad Ezpeleta Oeste</li>
+                        <li class="mb-1"><strong>Dirección:</strong> República de Francia 1400</li>
+                        <li class="mb-1"><strong>CUE:</strong> 0622897</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="bg-black text-white py-4 mt-5 border-top border-danger">
+        <div class="container text-center">
+            <p class="mb-1 fw-bold">&copy; 2026 - Computación / Programación - Proyecto DOOM</p>
+            <p class="small text-secondary mb-3">Educación Técnico Profesional | Ámbito Formal</p>
+            <p class="mb-0">
+                Síguenos en Instagram: 
+                <a href="https://www.instagram.com/esetunq/" target="_blank" class="text-danger text-decoration-none fw-bold hover-underline">
+                    @esetunq ↗
+                </a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
